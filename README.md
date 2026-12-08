@@ -27,6 +27,58 @@ Developed as a B.Tech CSE (AI & ML) final-year portfolio project.
 | Intelligence workspace | Local rule-based assistant, filters, descriptive insights, Excel and optional PDF reports |
 | Engineering | Password gate, automated tests, GitHub Actions and Docker Compose configuration |
 
+## Dashboard screenshots
+
+Illustrative demo outputs; not live platform metrics.
+
+### Secure Login
+
+![Secure Login](screenshots/secure-login.webp)
+
+### Data Management
+
+![Data Management](screenshots/data-management.webp)
+
+### Home Dashboard
+
+![Home Dashboard](screenshots/home-dashboard.webp)
+
+### Platform Comparison
+
+![Platform Comparison](screenshots/platform-comparison.webp)
+
+### Engagement Analytics
+
+![Engagement Analytics](screenshots/engagement-analytics.webp)
+
+### Audience Insights
+
+![Audience Insights](screenshots/audience-insights.webp)
+
+### Sentiment Analysis
+
+![Sentiment Analysis](screenshots/sentiment-analysis.webp)
+
+### ML Prediction
+
+![ML Prediction](screenshots/ml-prediction.webp)
+
+### AI Recommendations
+
+![AI Recommendations](screenshots/ai-recommendations.webp)
+
+### NLP Intelligence
+
+![NLP Intelligence](screenshots/nlp-intelligence.webp)
+
+### Advanced ML Forecasting
+
+![Advanced ML Forecasting](screenshots/advanced-ml-forecasting.webp)
+
+### Intelligence Workspace
+
+![Intelligence Workspace](screenshots/intelligence-workspace.webp)
+
 ## Architecture overview
 
 ```mermaid
