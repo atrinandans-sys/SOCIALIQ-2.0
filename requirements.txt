@@ -1,0 +1,12 @@
+# SOCIALIQ - Python 3.10+ recommended (tested on 3.12)
+streamlit>=1.50
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+plotly>=5.20
+textblob>=0.18
+nltk>=3.8
+openpyxl>=3.1
+requests>=2.31
+pytest>=8.0

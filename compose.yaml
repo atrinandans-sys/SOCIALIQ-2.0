@@ -1,0 +1,22 @@
+services:
+  socialiq:
+    build:
+      context: .
+      args:
+        INSTALL_XGBOOST: "${INSTALL_XGBOOST:-false}"
+        INSTALL_NLP: "${INSTALL_NLP:-false}"
+    ports:
+      - "127.0.0.1:8501:8501"
+    volumes:
+      - type: bind
+        source: ./.streamlit/secrets.toml
+        target: /app/.streamlit/secrets.toml
+        read_only: true
+        bind:
+          create_host_path: false
+      - socialiq_runtime:/app/runtime
+      - socialiq_logs:/app/logs
+    restart: unless-stopped
+volumes:
+  socialiq_runtime:
+  socialiq_logs:

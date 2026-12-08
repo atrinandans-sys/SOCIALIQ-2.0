@@ -1,0 +1,4 @@
+# Optional: install after base requirements; Python 3.12 recommended
+# CPU inference; torch wheels may be large.
+torch>=2.6,<3
+transformers>=4.48,<5

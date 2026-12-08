@@ -1,0 +1,2 @@
+# Optional PDF reports
+reportlab>=4.0

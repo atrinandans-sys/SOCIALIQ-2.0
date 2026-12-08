@@ -1,0 +1,56 @@
+venv/
+__pycache__/
+*.pyc
+logs/
+data/socialiq.db
+.pytest_cache/
+
+# Private local authentication secret
+.streamlit/secrets.toml
+
+.venv/
+*.db-wal
+*.db-shm
+
+# Never publish local or unverified data
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.zip
+runtime/
+data/extended/
+.coverage
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Security
+.streamlit/secrets.toml
+.env
+.env.*
+*.key
+*.pem
+
+# Private Data
+*.csv
+*.xlsx
+*.db
+*.sqlite
+*.sqlite3
+exports/
+database/
+
+# Temporary Files
+*.log
+*.zip
+.DS_Store
+Thumbs.db

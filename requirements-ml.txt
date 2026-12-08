@@ -1,0 +1,2 @@
+# Optional XGBoost model for Phase 3
+xgboost>=2.1,<4
